@@ -1,6 +1,6 @@
-## Supporting the project
+## Support the project
 
-Although only a great disaster could make me stop, money buys me precious time.
+Although only a great disaster could make me stop, money buys me precious time and energy.
 
 You can support the project by giving a donation and get rewards (hah) from that by donating on my [Patreon](https://www.patreon.com/NeroGM). If you don't care about rewards you can also just use [Ko-fi](https://ko-fi.com/NeroGM).
 
