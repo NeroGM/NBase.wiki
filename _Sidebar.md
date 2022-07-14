@@ -1,1 +1,2 @@
-- [About the wiki](About-the-wiki.md)
+- [About the wiki](https://github.com/NeroGM/NBase/wiki/About-the-wiki)
+- [Introduction](https://github.com/NeroGM/NBase/wiki/Introduction)
