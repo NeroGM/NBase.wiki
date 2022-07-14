@@ -1,4 +1,5 @@
 - [Home](https://github.com/NeroGM/NBase/wiki/Home)
 - [Introduction](https://github.com/NeroGM/NBase/wiki/Introduction)
+- [Supported platforms](https://github.com/NeroGM/NBase/wiki/Supported-platforms)
 - [What is planned](https://github.com/NeroGM/NBase/wiki/What-is-planned)
 - [What you can do](https://github.com/NeroGM/NBase/wiki/What-you-can-do)
