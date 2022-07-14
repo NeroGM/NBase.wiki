@@ -4,15 +4,16 @@
 That's how NBase was made. NBase is a library that I built on top of heaps which provides classes that will make my indie game dev journey easier. It only provides classes for the 2D side of Heaps for now, but 3D is planned.
 
 It is currently in its early stage and in very active development, but you already get some cool features on top of Heaps' features. As of v0.1.2 :
- * An atlas class for combining your images into one single texture.
- * A sprite class for displaying your images and "complex" resources like aseprite files, gifs and spritesheets.
- * Scene/subscene/interactive classes for allowing you to have more complex interactions, having scene on scene on scene, etc...
- * An "all-in-one" file system that provides you with hot-reloading on javascript target with a local server, and boost your game loading times using multithreading.
- * A Tween class.
- * A Graphics class for drawing using less lines of code and complex fill operations.
- * Object classes have tags
- * A manager class, which can be used for creating/switching scenes.
- * A camera class with some nice functions for dealing with objects added to the camera and rescaling of objects. (Its the "scroller" kind.)
+ - An atlas class for combining your images into one single texture.
+ - A sprite class for displaying your images and "complex" resources like aseprite files, gifs and spritesheets.
+ - Scene/subscene/interactive classes for allowing you to have more complex interactions, having scene on scene on scene, etc...
+ - An "all-in-one" file system that provides you with hot-reloading on javascript target with a local server, and boost your game loading times using multithreading.
+ - A Tween class.
+ - A Graphics class for drawing using less lines of code and complex fill operations.
+ - Object classes have tags
+ - A manager class, which can be used for creating/switching scenes.
+ - A camera class with some nice functions for dealing with objects added to the camera and rescaling of objects. (Its the "scroller" kind.)
+ - Etc...
 
 Also, at least 90% of the code is documented so that you can understand, learn and build your own stuff from it if you want.
 
