@@ -1,5 +1,5 @@
 ## The summary
-[Heaps](https://heaps.io) is a great tool that offers a lot of control over what you can do with it. Its barebone features are probably the main reasons people are sticking with it. It is [open source](LINK) so you can add any feature/bug you want yourself by directly digging into the code. The downside is that it requires you to implement all your most relevant high-level features yourself, which is a daunting task to not so experienced developers.
+[Heaps](https://heaps.io) is a great tool that offers a lot of control over what you can do with it. Its barebone features are probably the main reasons people are sticking with it. It is [open source](LINK) so you can add any feature/bugfix you want yourself by directly digging into the code. The downside is that it requires you to implement all your most relevant high-level features yourself, which is a daunting task to not so experienced developers.
 
 That's how NBase was made. NBase is a library that I built on top of heaps which provides classes that will make my indie game dev journey easier. It only provides classes for the 2D side of Heaps for now, but 3D is planned.
 
