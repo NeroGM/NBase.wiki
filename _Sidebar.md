@@ -1,4 +1,4 @@
-- [Home](https://github.com/NeroGM/NBase/wiki/Home.md)
-- [Introduction](https://github.com/NeroGM/NBase/wiki/Introduction.md)
-- [What is planned](https://github.com/NeroGM/NBase/wiki/What-is-planned.md)
-- [What you can do](https://github.com/NeroGM/NBase/wiki/What-you-can-do.md)
+- [Home](https://github.com/NeroGM/NBase/wiki/Home)
+- [Introduction](https://github.com/NeroGM/NBase/wiki/Introduction)
+- [What is planned](https://github.com/NeroGM/NBase/wiki/What-is-planned)
+- [What you can do](https://github.com/NeroGM/NBase/wiki/What-you-can-do)
